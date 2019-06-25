@@ -20,6 +20,15 @@ and for block type formulas (displayMath):
 
 Hit '_Preview_' or '_Save_' to let them show up.
 
+For formatting of display equations in Redmine you can use the following textile template:
+
+```
+table{border:0; width: 100%;}.
+|={width: 20pt; border:0;}.|={border:0}. $$ E_0=mc^2 $$|={width: 20pt; border:0;}. (1)|
+```
+
+It will display the equation aligned in the center with a reference number aligned to the right.
+
 ## FAQ
 Q: Why do the formulas don't show up in PDFs?
 
