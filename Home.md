@@ -29,6 +29,15 @@ table{border:0; width: 100%;}.
 
 It will display the equation aligned in the center with a reference number aligned to the right.
 
+It's a bit more trickier to insert a period or a comma after your display equation. You can do it with the following template:
+
+```
+table{border:0; width:100%;}.
+|={border:0;padding:10pt;}.|>{width:50%;border:0;}.|={border:0}. $$ E_0=mc^2 $$|<{width: 50%;border:0;}. ,|={width:20pt;border:0;}.(1)|
+```
+
+The above markup creates two more cells around the equation, makes them occupy all available space, and inserts a comma left aligned in the right one. The leftmost cell that serves to counterbalance the width of the reference number uses `padding` attribute instead of `width`, because otherwise it will collapse.
+
 ## FAQ
 Q: Why do the formulas don't show up in PDFs?
 
